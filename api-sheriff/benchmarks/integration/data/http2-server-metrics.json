@@ -1,0 +1,54 @@
+{
+  "benchmark": {
+    "name": "http2",
+    "start_time": "2026-12-04T20:00:19.019Z",
+    "end_time": "2026-12-04T20:01:19.035Z",
+    "duration_seconds": 60
+  },
+  "resources": {
+    "cpu": {
+      "process": {
+        "average_percent": 56.4,
+        "peak_percent": 60.9,
+        "std_dev": 4.17,
+        "percentiles": {
+          "p50": 57.5,
+          "p75": 59.9,
+          "p90": 60.5,
+          "p99": 60.9
+        }
+      },
+      "system": {
+        "average_percent": 56.5,
+        "peak_percent": 61.0,
+        "std_dev": 4.04
+      },
+      "cores_available": 4
+    },
+    "memory": {
+      "heap": {
+        "average_mb": 23.9,
+        "peak_mb": 50.0,
+        "final_mb": 50.0
+      },
+      "gc": {
+        "overhead_percent": 0.0
+      }
+    },
+    "threads": {
+      "average": 26,
+      "peak": 26,
+      "final": 26,
+      "daemon": 17
+    }
+  },
+  "application": {
+    "jwt_validations": {
+      "total": 47670,
+      "success": 47670,
+      "errors": 0,
+      "cache_hits": 23835,
+      "cache_hit_rate_percent": 50.0
+    }
+  }
+}
