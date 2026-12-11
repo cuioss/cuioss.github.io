@@ -1,0 +1,27 @@
+[04:13:09.022] [Test] [info] Started: should handle configuration dialog failures gracefully
+[04:13:09.023] [Auth] [info] Ensuring NiFi is ready for testing...
+[04:13:09.023] [Auth] [info] Checking NiFi accessibility...
+[04:13:09.080] [Auth] [info] NiFi service is accessible
+[04:13:10.280] [Auth] [info] NiFi is ready for testing
+[04:13:10.280] [Processor] [info] Verifying MultiIssuerJWTTokenAuthenticator is on canvas...
+[04:13:10.403] [Processor] [info] MultiIssuerJWTTokenAuthenticator found on canvas with ID: 143914df-0581-5ae2-ab51-514a7bc830e6
+[04:13:10.403] [Processor] [info] Processor already on canvas
+[04:13:10.403] [Processor] [info] Navigating to process group: https://localhost:9095/nifi#/process-groups/bfbfae55-79b0-5ac6-9830-8a95a2230479
+[04:13:11.372] [Processor] [info] All preconditions met
+[04:13:11.372] [Processor] [info] Stopping MultiIssuerJWTTokenAuthenticator processor...
+[04:13:11.372] [Processor] [info] Verifying MultiIssuerJWTTokenAuthenticator is on canvas...
+[04:13:11.453] [Processor] [info] MultiIssuerJWTTokenAuthenticator found on canvas with ID: 143914df-0581-5ae2-ab51-514a7bc830e6
+[04:13:11.503] [Processor] [info] Processor stopped successfully
+[04:13:12.680] [Processor] [warn] Processor interaction failed (rightclick): locator.click: Timeout 1000ms exceeded.
+Call log:
+[2m  - waiting for locator('[data-nonexistent="true"]')[22m
+
+[04:13:13.782] [Processor] [warn] Processor interaction failed (doubleclick): locator.dblclick: Timeout 1000ms exceeded.
+Call log:
+[2m  - waiting for locator('[data-nonexistent="true"]')[22m
+
+[04:13:13.782] [Processor] [warn] Configure processor failed: locator.dblclick: Timeout 1000ms exceeded.
+Call log:
+[2m  - waiting for locator('[data-nonexistent="true"]')[22m
+
+[04:13:13.783] [Test] [info] Finished: passed
