@@ -1,77 +1,77 @@
 {
   "metadata": {
-    "timestamp": "2026-12-23T08:24:21.175203446Z",
-    "displayTimestamp": "2026-12-23 08:24:21 UTC",
+    "timestamp": "2026-12-23T08:42:53.391830965Z",
+    "displayTimestamp": "2026-12-23 08:42:53 UTC",
     "benchmarkType": "Integration Performance",
     "reportVersion": "2.0"
   },
   "overview": {
-    "throughput": "12.5K ops/s",
-    "latency": "4.3ms",
-    "throughputOpsPerSec": 12545.05,
-    "latencyMs": 3.55,
+    "throughput": "7.9K ops/s",
+    "latency": "6.7ms",
+    "throughputOpsPerSec": 7855.57,
+    "latencyMs": 5.73,
     "throughputBenchmarkName": "jwtValidation",
     "latencyBenchmarkName": "jwtValidation",
-    "performanceScore": 98,
-    "performanceGrade": "A",
-    "performanceGradeClass": "grade-a"
+    "performanceScore": 86,
+    "performanceGrade": "B",
+    "performanceGradeClass": "grade-b"
   },
   "benchmarks": [
     {
       "name": "jwtValidation",
       "fullName": "wrk.jwtValidation",
       "mode": "thrpt",
-      "score": "12.5K ops/s",
+      "score": "7.9K ops/s",
       "scoreUnit": "ops/s",
-      "throughput": "12.5K ops/s",
-      "latency": "4.3ms",
-      "error": 3.02,
-      "variabilityCoefficient": 70.89201877934272,
-      "confidenceLow": 1.2399999999999998,
-      "confidenceHigh": 7.279999999999999,
+      "throughput": "7.9K ops/s",
+      "latency": "6.7ms",
+      "error": 4.78,
+      "variabilityCoefficient": 71.23695976154994,
+      "confidenceLow": 1.9299999999999997,
+      "confidenceHigh": 11.49,
       "percentiles": {
-        "50.0": 3.55,
-        "75.0": 5.36,
-        "90.0": 7.81,
-        "99.0": 14.95
+        "50.0": 5.73,
+        "75.0": 8.42,
+        "90.0": 11.91,
+        "99.0": 21.24
       }
     },
     {
       "name": "mockJwtValidation",
       "fullName": "wrk.mockJwtValidation",
       "mode": "thrpt",
-      "score": "23.2K ops/s",
+      "score": "14.8K ops/s",
       "scoreUnit": "ops/s",
-      "throughput": "23.2K ops/s",
-      "latency": "2.3ms",
-      "error": 1.91,
-      "variabilityCoefficient": 81.62393162393163,
-      "confidenceLow": 0.42999999999999994,
-      "confidenceHigh": 4.25,
+      "throughput": "14.8K ops/s",
+      "latency": "3.6ms",
+      "error": 2.86,
+      "variabilityCoefficient": 79.44444444444444,
+      "confidenceLow": 0.7400000000000002,
+      "confidenceHigh": 6.46,
       "percentiles": {
-        "50.0": 1.76,
-        "75.0": 2.63,
-        "90.0": 3.87,
-        "99.0": 8.07
+        "50.0": 2.87,
+        "75.0": 4.21,
+        "90.0": 6.05,
+        "99.0": 12.4
       }
     },
     {
       "name": "healthLiveCheck",
       "fullName": "wrk.healthLiveCheck",
       "mode": "thrpt",
-      "score": "29.8K ops/s",
+      "score": "19.9K ops/s",
       "scoreUnit": "ops/s",
-      "throughput": "29.8K ops/s",
-      "latency": "1.8ms",
-      "error": 2.21,
-      "variabilityCoefficient": 120.1086956521739,
+      "throughput": "19.9K ops/s",
+      "latency": "2.7ms",
+      "error": 3.39,
+      "variabilityCoefficient": 124.63235294117648,
       "confidenceLow": 0,
-      "confidenceHigh": 4.05,
+      "confidenceHigh": 6.11,
       "percentiles": {
-        "50.0": 1.45,
-        "75.0": 2.07,
-        "90.0": 3.08,
-        "99.0": 7.08
+        "50.0": 2.19,
+        "75.0": 2.92,
+        "90.0": 4.21,
+        "99.0": 9.45
       }
     }
   ],
@@ -82,14 +82,14 @@
       "healthLiveCheck"
     ],
     "throughput": [
-      12545.05,
-      23241.87,
-      29844.09
+      7855.57,
+      14847.43,
+      19853.32
     ],
     "latency": [
-      3.55,
-      1.76,
-      1.45
+      5.73,
+      2.87,
+      2.19
     ],
     "percentilesData": {
       "percentileLabels": [
@@ -110,30 +110,30 @@
       "data": {
         "jwtValidation": [
           null,
-          3.55,
-          7.81,
+          5.73,
+          11.91,
           null,
-          14.95,
+          21.24,
           null,
           null,
           null
         ],
         "mockJwtValidation": [
           null,
-          1.76,
-          3.87,
+          2.87,
+          6.05,
           null,
-          8.07,
+          12.4,
           null,
           null,
           null
         ],
         "healthLiveCheck": [
           null,
-          1.45,
-          3.08,
+          2.19,
+          4.21,
           null,
-          7.08,
+          9.45,
           null,
           null,
           null
@@ -151,14 +151,14 @@
           null
         ],
         "50.0th": [
-          3.55,
-          1.76,
-          1.45
+          5.73,
+          2.87,
+          2.19
         ],
         "90.0th": [
-          7.81,
-          3.87,
-          3.08
+          11.91,
+          6.05,
+          4.21
         ],
         "95.0th": [
           null,
@@ -166,9 +166,9 @@
           null
         ],
         "99.0th": [
-          14.95,
-          8.07,
-          7.08
+          21.24,
+          12.4,
+          9.45
         ],
         "99.9th": [
           null,
@@ -190,37 +190,37 @@
   },
   "trends": {
     "available": true,
-    "direction": "up",
-    "changePercentage": 7.6923076923076925,
-    "movingAverage": 94.5,
-    "throughputTrend": 45.87267441860464,
-    "latencyTrend": -17.441860465116278,
+    "direction": "down",
+    "changePercentage": -5.4945054945054945,
+    "movingAverage": 88.5,
+    "throughputTrend": -8.656162790697678,
+    "latencyTrend": 33.25581395348839,
     "chartData": {
       "timestamps": [
-        "2026-12-23T08:14:40.556390293Z",
+        "2026-12-23T08:32:02.661088287Z",
         "Current"
       ],
       "throughput": [
         8600,
-        12545.05
+        7855.57
       ],
       "latency": [
         4.3,
-        3.55
+        5.73
       ],
       "performanceScores": [
         91,
-        98
+        86
       ],
       "statistics": {
-        "throughputMin": 8600,
-        "throughputMax": 12545.05,
-        "throughputAvg": 10572.525,
-        "latencyMin": 3.55,
-        "latencyMax": 4.3,
-        "latencyAvg": 3.925
+        "throughputMin": 7855.57,
+        "throughputMax": 8600,
+        "throughputAvg": 8227.785,
+        "latencyMin": 4.3,
+        "latencyMax": 5.73,
+        "latencyAvg": 5.015000000000001
       }
     },
-    "summary": "Performance improved by 7.7%"
+    "summary": "Performance decreased by 5.5%"
   }
 }
