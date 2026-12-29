@@ -1,0 +1,389 @@
+{
+  "metadata": {
+    "timestamp": "2026-12-29T20:13:54.428446034Z",
+    "displayTimestamp": "2026-12-29 20:13:54 UTC",
+    "benchmarkType": "Integration Performance",
+    "reportVersion": "2.0"
+  },
+  "overview": {
+    "throughput": "5.6K ops/s",
+    "latency": "8.7ms",
+    "throughputOpsPerSec": 5638.47,
+    "latencyMs": 8,
+    "throughputBenchmarkName": "bearerProxied",
+    "latencyBenchmarkName": "bearerProxied",
+    "performanceScore": 74,
+    "performanceGrade": "C",
+    "performanceGradeClass": "grade-c"
+  },
+  "benchmarks": [
+    {
+      "name": "bearerProxied",
+      "fullName": "k6.api-sheriff.bearerProxied",
+      "mode": "thrpt",
+      "score": "5.6K ops/s",
+      "scoreUnit": "ops/s",
+      "throughput": "5.6K ops/s",
+      "latency": "8.7ms",
+      "error": 0,
+      "variabilityCoefficient": 0,
+      "confidenceLow": 8.7,
+      "confidenceHigh": 8.7,
+      "percentiles": {
+        "50.0": 8,
+        "75.0": 10.14,
+        "90.0": 12.98,
+        "99.0": 21.25
+      }
+    },
+    {
+      "name": "gatewayHealth",
+      "fullName": "k6.api-sheriff.gatewayHealth",
+      "mode": "thrpt",
+      "score": "8.2K ops/s",
+      "scoreUnit": "ops/s",
+      "throughput": "8.2K ops/s",
+      "latency": "6.0ms",
+      "error": 0,
+      "variabilityCoefficient": 0,
+      "confidenceLow": 6.02,
+      "confidenceHigh": 6.02,
+      "percentiles": {
+        "50.0": 5.47,
+        "75.0": 6.07,
+        "90.0": 8.11,
+        "99.0": 13.81
+      }
+    },
+    {
+      "name": "graphql",
+      "fullName": "k6.api-sheriff.graphql",
+      "mode": "thrpt",
+      "score": "5.7K ops/s",
+      "scoreUnit": "ops/s",
+      "throughput": "5.7K ops/s",
+      "latency": "8.6ms",
+      "error": 0,
+      "variabilityCoefficient": 0,
+      "confidenceLow": 8.63,
+      "confidenceHigh": 8.63,
+      "percentiles": {
+        "50.0": 7.98,
+        "75.0": 10.15,
+        "90.0": 12.95,
+        "99.0": 20.95
+      }
+    },
+    {
+      "name": "grpcUnary",
+      "fullName": "k6.api-sheriff.grpcUnary",
+      "mode": "thrpt",
+      "score": "3.9K ops/s",
+      "scoreUnit": "ops/s",
+      "throughput": "3.9K ops/s",
+      "latency": "13ms",
+      "error": 0,
+      "variabilityCoefficient": 0,
+      "confidenceLow": 12.79,
+      "confidenceHigh": 12.79,
+      "percentiles": {
+        "50.0": 11.57,
+        "75.0": 14.8,
+        "90.0": 19.3,
+        "99.0": 33.31
+      }
+    },
+    {
+      "name": "healthLiveCheck",
+      "fullName": "k6.api-sheriff.healthLiveCheck",
+      "mode": "thrpt",
+      "score": "13K ops/s",
+      "scoreUnit": "ops/s",
+      "throughput": "13K ops/s",
+      "latency": "3.8ms",
+      "error": 0,
+      "variabilityCoefficient": 0,
+      "confidenceLow": 3.78,
+      "confidenceHigh": 3.78,
+      "percentiles": {
+        "50.0": 3.34,
+        "75.0": 4.06,
+        "90.0": 5.65,
+        "99.0": 10.16
+      }
+    },
+    {
+      "name": "http2",
+      "fullName": "k6.api-sheriff.http2",
+      "mode": "thrpt",
+      "score": "6.4K ops/s",
+      "scoreUnit": "ops/s",
+      "throughput": "6.4K ops/s",
+      "latency": "7.7ms",
+      "error": 0,
+      "variabilityCoefficient": 0,
+      "confidenceLow": 7.73,
+      "confidenceHigh": 7.73,
+      "percentiles": {
+        "50.0": 7.12,
+        "75.0": 9.03,
+        "90.0": 11.51,
+        "99.0": 19.18
+      }
+    },
+    {
+      "name": "passthroughRelay",
+      "fullName": "k6.api-sheriff.passthroughRelay",
+      "mode": "thrpt",
+      "score": "18K ops/s",
+      "scoreUnit": "ops/s",
+      "throughput": "18K ops/s",
+      "latency": "2.7ms",
+      "error": 0,
+      "variabilityCoefficient": 0,
+      "confidenceLow": 2.65,
+      "confidenceHigh": 2.65,
+      "percentiles": {
+        "50.0": 2.2,
+        "75.0": 3.3,
+        "90.0": 5.01,
+        "99.0": 10.18
+      }
+    },
+    {
+      "name": "passthroughRelayEmpty",
+      "fullName": "k6.api-sheriff.passthroughRelayEmpty",
+      "mode": "thrpt",
+      "score": "6.9K ops/s",
+      "scoreUnit": "ops/s",
+      "throughput": "6.9K ops/s",
+      "latency": "7.1ms",
+      "error": 0,
+      "variabilityCoefficient": 0,
+      "confidenceLow": 7.14,
+      "confidenceHigh": 7.14,
+      "percentiles": {
+        "50.0": 6.47,
+        "75.0": 8.74,
+        "90.0": 11.54,
+        "99.0": 19.7
+      }
+    },
+    {
+      "name": "proxiedStatic",
+      "fullName": "k6.api-sheriff.proxiedStatic",
+      "mode": "thrpt",
+      "score": "6.3K ops/s",
+      "scoreUnit": "ops/s",
+      "throughput": "6.3K ops/s",
+      "latency": "7.8ms",
+      "error": 0,
+      "variabilityCoefficient": 0,
+      "confidenceLow": 7.79,
+      "confidenceHigh": 7.79,
+      "percentiles": {
+        "50.0": 7.15,
+        "75.0": 9.07,
+        "90.0": 11.61,
+        "99.0": 19.4
+      }
+    },
+    {
+      "name": "uploadLarge",
+      "fullName": "k6.api-sheriff.uploadLarge",
+      "mode": "thrpt",
+      "score": "1.31 ops/s",
+      "scoreUnit": "ops/s",
+      "throughput": "1.31 ops/s",
+      "latency": "3.7s",
+      "error": 0,
+      "variabilityCoefficient": 0,
+      "confidenceLow": 3741.47,
+      "confidenceHigh": 3741.47,
+      "percentiles": {
+        "50.0": 3643.51,
+        "75.0": 4495.93,
+        "90.0": 4826.75,
+        "99.0": 4929.77
+      }
+    },
+    {
+      "name": "uploadSmall",
+      "fullName": "k6.api-sheriff.uploadSmall",
+      "mode": "thrpt",
+      "score": "71 ops/s",
+      "scoreUnit": "ops/s",
+      "throughput": "71 ops/s",
+      "latency": "701ms",
+      "error": 0,
+      "variabilityCoefficient": 0,
+      "confidenceLow": 700.56,
+      "confidenceHigh": 700.56,
+      "percentiles": {
+        "50.0": 689.27,
+        "75.0": 728.27,
+        "90.0": 774.06,
+        "99.0": 883.16
+      }
+    },
+    {
+      "name": "websocketEcho",
+      "fullName": "k6.api-sheriff.websocketEcho",
+      "mode": "thrpt",
+      "score": "4.4K ops/s",
+      "scoreUnit": "ops/s",
+      "throughput": "4.4K ops/s",
+      "latency": "9.4ms",
+      "error": 0,
+      "variabilityCoefficient": 0,
+      "confidenceLow": 9.36,
+      "confidenceHigh": 9.36,
+      "percentiles": {
+        "50.0": 9,
+        "75.0": 12,
+        "90.0": 17,
+        "99.0": 27
+      }
+    }
+  ],
+  "chartData": {
+    "labels": [
+      "bearerProxied",
+      "gatewayHealth",
+      "graphql",
+      "grpcUnary",
+      "healthLiveCheck",
+      "http2",
+      "passthroughRelay",
+      "passthroughRelayEmpty",
+      "proxiedStatic",
+      "uploadLarge",
+      "uploadSmall",
+      "websocketEcho"
+    ],
+    "throughput": [
+      5638.47,
+      8209.2,
+      5720.64,
+      3863.3,
+      12995.89,
+      6386.89,
+      18180.33,
+      6907.07,
+      6349.14,
+      1.31,
+      70.99,
+      4387.54
+    ],
+    "latency": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "percentilesData": {
+      "percentileLabels": [
+        "P0",
+        "P50",
+        "P90",
+        "P95",
+        "P99",
+        "P99.9",
+        "P99.99",
+        "P100"
+      ],
+      "benchmarks": [],
+      "data": {},
+      "labels": [],
+      "datasets": {
+        "0.0th": [],
+        "50.0th": [],
+        "90.0th": [],
+        "95.0th": [],
+        "99.0th": [],
+        "99.9th": [],
+        "99.99th": [],
+        "100.0th": []
+      }
+    }
+  },
+  "trends": {
+    "available": true,
+    "direction": "down",
+    "changePercentage": -6.188072298241611,
+    "movingAverage": 72,
+    "throughputTrend": -17.05155761747748,
+    "latencyTrend": 6.6986057824981735,
+    "chartData": {
+      "timestamps": [
+        "2026-12-27T13:10:25.216139132Z",
+        "2026-12-27T13:35:22.865301615Z",
+        "2026-12-27T17:15:51.944173079Z",
+        "2026-12-28T02:45:10.889051590Z",
+        "2026-12-28T15:30:38.109137564Z",
+        "2026-12-28T23:32:36.268750853Z",
+        "2026-12-29T02:29:42.913402409Z",
+        "2026-12-29T09:43:37.061730576Z",
+        "2026-12-29T15:33:59.808952788Z",
+        "2026-12-29T19:51:13.094885127Z",
+        "Current"
+      ],
+      "throughput": [
+        4300,
+        3000,
+        3800,
+        4100,
+        5600,
+        4100,
+        4200,
+        4800,
+        5100,
+        7400,
+        5638.47
+      ],
+      "latency": [
+        12,
+        17,
+        13,
+        12,
+        8.8,
+        12,
+        12,
+        10,
+        9.7,
+        6.7,
+        8
+      ],
+      "performanceScores": [
+        65,
+        56,
+        63,
+        64,
+        74,
+        65,
+        65,
+        69,
+        70,
+        82,
+        74
+      ],
+      "statistics": {
+        "throughputMin": 3000,
+        "throughputMax": 7400,
+        "throughputAvg": 4730.77,
+        "latencyMin": 6.7,
+        "latencyMax": 17,
+        "latencyAvg": 11.018181818181818
+      }
+    },
+    "summary": "Performance decreased by 6.2%"
+  }
+}
