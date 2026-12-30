@@ -1,0 +1,253 @@
+{
+  "metadata": {
+    "timestamp": "2026-12-30T20:03:08.765389548Z",
+    "displayTimestamp": "2026-12-30 20:03:08 UTC",
+    "benchmarkType": "Micro Performance",
+    "reportVersion": "2.0",
+    "projectName": "Token-Sheriff"
+  },
+  "overview": {
+    "throughput": "70.1K ops/s",
+    "latency": "1.47ms",
+    "throughputOpsPerSec": 70065.10774120176,
+    "latencyMs": 1.4656076831938607,
+    "throughputBenchmarkName": "measureThroughput",
+    "latencyBenchmarkName": "measureAverageTime",
+    "performanceScore": 384,
+    "performanceGrade": "A+",
+    "performanceGradeClass": "grade-a+"
+  },
+  "benchmarks": [
+    {
+      "name": "measureThroughput",
+      "fullName": "de.cuioss.sheriff.token.validation.benchmark.standard.SimpleCoreValidationBenchmark.measureThroughput",
+      "mode": "thrpt",
+      "score": "70.1K ops/s",
+      "scoreUnit": "ops/s",
+      "throughput": "70.1K ops/s",
+      "error": 3794.5183569104315,
+      "percentiles": {
+        "0.0": 0.01454354728655028,
+        "50.0": 0.01426669261762532,
+        "90.0": 0.013983568343175767,
+        "95.0": 0.013983568343175767,
+        "99.0": 0.013983568343175767,
+        "99.9": 0.013983568343175767,
+        "99.99": 0.013983568343175767,
+        "99.999": 0.013983568343175767,
+        "99.9999": 0.013983568343175767,
+        "100.0": 0.013983568343175767
+      }
+    },
+    {
+      "name": "validateMixedTokens0",
+      "fullName": "de.cuioss.sheriff.token.validation.benchmark.standard.SimpleErrorLoadBenchmark.validateMixedTokens0",
+      "mode": "thrpt",
+      "score": "69.7K ops/s",
+      "scoreUnit": "ops/s",
+      "throughput": "69.7K ops/s",
+      "error": 7147.0395668106585,
+      "percentiles": {
+        "0.0": 0.015073285496701979,
+        "50.0": 0.0141968893704609,
+        "90.0": 0.014161651486815021,
+        "95.0": 0.014161651486815021,
+        "99.0": 0.014161651486815021,
+        "99.9": 0.014161651486815021,
+        "99.99": 0.014161651486815021,
+        "99.999": 0.014161651486815021,
+        "99.9999": 0.014161651486815021,
+        "100.0": 0.014161651486815021
+      }
+    },
+    {
+      "name": "validateMixedTokens50",
+      "fullName": "de.cuioss.sheriff.token.validation.benchmark.standard.SimpleErrorLoadBenchmark.validateMixedTokens50",
+      "mode": "thrpt",
+      "score": "85.6K ops/s",
+      "scoreUnit": "ops/s",
+      "throughput": "85.6K ops/s",
+      "error": 15165.135586155957,
+      "percentiles": {
+        "0.0": 0.012730100687803047,
+        "50.0": 0.011460832871208691,
+        "90.0": 0.011423966223618538,
+        "95.0": 0.011423966223618538,
+        "99.0": 0.011423966223618538,
+        "99.9": 0.011423966223618538,
+        "99.99": 0.011423966223618538,
+        "99.999": 0.011423966223618538,
+        "99.9999": 0.011423966223618538,
+        "100.0": 0.011423966223618538
+      }
+    },
+    {
+      "name": "measureAverageTime",
+      "fullName": "de.cuioss.sheriff.token.validation.benchmark.standard.SimpleCoreValidationBenchmark.measureAverageTime",
+      "mode": "avgt",
+      "score": "1.5K us/op",
+      "scoreUnit": "us/op",
+      "latency": "1.5K us/op",
+      "error": 75.51844161914399,
+      "percentiles": {
+        "0.0": 1.438467636790274,
+        "50.0": 1.4708714182991816,
+        "90.0": 1.483044228824665,
+        "95.0": 1.483044228824665,
+        "99.0": 1.483044228824665,
+        "99.9": 1.483044228824665,
+        "99.99": 1.483044228824665,
+        "99.999": 1.483044228824665,
+        "99.9999": 1.483044228824665,
+        "100.0": 1.483044228824665
+      }
+    }
+  ],
+  "chartData": {
+    "labels": [
+      "measureThroughput",
+      "validateMixedTokens0",
+      "validateMixedTokens50",
+      "measureAverageTime"
+    ],
+    "throughput": [
+      70065.10774120176,
+      69660.09211346523,
+      85595.3173043232,
+      null
+    ],
+    "latency": [
+      null,
+      null,
+      null,
+      1.4708714182991816
+    ],
+    "percentilesData": {
+      "percentileLabels": [
+        "P0",
+        "P50",
+        "P90",
+        "P95",
+        "P99",
+        "P99.9",
+        "P99.99",
+        "P100"
+      ],
+      "benchmarks": [
+        "measureAverageTime"
+      ],
+      "data": {
+        "measureAverageTime": [
+          1.438467636790274,
+          1.4708714182991816,
+          1.483044228824665,
+          1.483044228824665,
+          1.483044228824665,
+          1.483044228824665,
+          1.483044228824665,
+          1.483044228824665
+        ]
+      },
+      "labels": [
+        "measureAverageTime"
+      ],
+      "datasets": {
+        "0.0th": [
+          1.438467636790274
+        ],
+        "50.0th": [
+          1.4708714182991816
+        ],
+        "90.0th": [
+          1.483044228824665
+        ],
+        "95.0th": [
+          1.483044228824665
+        ],
+        "99.0th": [
+          1.483044228824665
+        ],
+        "99.9th": [
+          1.483044228824665
+        ],
+        "99.99th": [
+          1.483044228824665
+        ],
+        "100.0th": [
+          1.483044228824665
+        ]
+      }
+    }
+  },
+  "trends": {
+    "available": true,
+    "direction": "down",
+    "changePercentage": -5.092834189931434,
+    "movingAverage": 329.2,
+    "throughputTrend": -5.164558746497491,
+    "latencyTrend": -0.47868828977562755,
+    "chartData": {
+      "timestamps": [
+        "2026-12-29T19:13:13.649561309Z",
+        "2026-12-29T19:30:00.230329047Z",
+        "2026-12-29T22:18:12.842812181Z",
+        "2026-12-29T23:47:51.871537023Z",
+        "2026-12-30T03:06:24.951571692Z",
+        "2026-12-30T09:51:50.112029435Z",
+        "2026-12-30T15:17:47.583101902Z",
+        "2026-12-30T16:35:08.078900322Z",
+        "2026-12-30T16:51:42.668263151Z",
+        "2026-12-30T18:34:03.237158449Z",
+        "Current"
+      ],
+      "throughput": [
+        43800,
+        50800,
+        46800,
+        70900,
+        49700,
+        59300,
+        51200,
+        46500,
+        50800,
+        81800,
+        70065.10774120176
+      ],
+      "latency": [
+        2.4,
+        2.1,
+        2.1,
+        1.49,
+        2.2,
+        1.82,
+        2,
+        2.2,
+        2.1,
+        1.26,
+        1.4656076831938607
+      ],
+      "performanceScores": [
+        240,
+        278,
+        258,
+        388,
+        271,
+        324,
+        281,
+        255,
+        278,
+        448,
+        384
+      ],
+      "statistics": {
+        "throughputMin": 43800,
+        "throughputMax": 81800,
+        "throughputAvg": 56515.0097946547,
+        "latencyMin": 1.26,
+        "latencyMax": 2.4,
+        "latencyAvg": 1.921418880290351
+      }
+    },
+    "summary": "Performance decreased by 5.1%"
+  }
+}
