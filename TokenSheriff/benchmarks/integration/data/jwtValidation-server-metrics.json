@@ -1,55 +1,55 @@
 {
   "benchmark": {
     "name": "jwtValidation",
-    "start_time": "2026-12-31T07:22:28Z",
-    "end_time": "2026-12-31T07:23:32Z",
-    "duration_seconds": 64
+    "start_time": "2026-12-31T08:13:03Z",
+    "end_time": "2026-12-31T08:14:06Z",
+    "duration_seconds": 63
   },
   "resources": {
     "cpu": {
       "process": {
-        "average_percent": 77.4,
-        "peak_percent": 84.3,
-        "std_dev": 19.85,
+        "average_percent": 80.9,
+        "peak_percent": 86.7,
+        "std_dev": 15.91,
         "percentiles": {
-          "p50": 83.2,
-          "p75": 83.9,
-          "p90": 84.0,
-          "p99": 84.3
+          "p50": 85.5,
+          "p75": 86.0,
+          "p90": 86.3,
+          "p99": 86.7
         }
       },
       "system": {
-        "average_percent": 95.2,
-        "peak_percent": 96.1,
-        "std_dev": 1.92
+        "average_percent": 94.6,
+        "peak_percent": 99.0,
+        "std_dev": 1.97
       },
       "cores_available": 4
     },
     "memory": {
       "heap": {
-        "average_mb": 12.2,
-        "peak_mb": 31.5,
-        "final_mb": 11.5
+        "average_mb": 22.5,
+        "peak_mb": 76.5,
+        "final_mb": 15.0
       },
       "gc": {
         "overhead_percent": 0.0
       }
     },
     "threads": {
-      "average": 66,
-      "peak": 71,
-      "final": 71,
-      "daemon": 46
+      "average": 70,
+      "peak": 75,
+      "final": 75,
+      "daemon": 40
     }
   },
   "application": {
     "jwt_validations": {
-      "total": 483897,
-      "success": 483897,
+      "total": 666593,
+      "success": 666593,
       "errors": 0,
-      "cache_hits": 77650,
+      "cache_hits": 106935,
       "cache_hit_rate_percent": 16.0,
-      "average_validation_time_ms": 0.25
+      "average_validation_time_ms": 0.2
     }
   }
 }
